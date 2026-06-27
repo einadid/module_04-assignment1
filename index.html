@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emamul Islam Nadid - Portfolio</title>
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top py-3">
+        <div class="container">
+            
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <img src="assets/images/logo.png" alt="Logo" width="45" height="45" class="me-2">
+                <span class="text-info fw-bold fs-4">Nadid</span>
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item">
+                        <a href="assets/resume/my-resume.pdf" 
+                           download="Emamul-Islam-Nadid-Resume.pdf" 
+                           class="btn btn-info text-white px-3">
+                            Resume <i class="bi bi-download"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="home" class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                
+                <!-- Left Side - Text -->
+                <div class="col-lg-7">
+                    <h1 class="display-3 fw-bold text-info">HI !</h1>
+                    <h1 class="display-4 fw-bold text-white mb-3">I'M EMAMUL ISLAM NADID</h1>
+                    <h5 class="text-white mb-4">Web Developer || React Developer || Programmer</h5>
+                    
+                    <p class="text-white-50 mb-4">
+                        I am an enthusiastic JavaScript developer with knowing some framework 
+                        for the frontend and the backend. I know Basic PHP and MySQL but 
+                        basically a MERN developer.
+                    </p>
+
+                    <!-- Social Icons -->
+                    <div class="d-flex align-items-center gap-3 flex-wrap">
+                        <a href="https://github.com/einadid" target="_blank" class="text-info fs-3">
+                            <i class="bi bi-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/einadid" target="_blank" class="text-info fs-3">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@einadid" target="_blank" class="text-info fs-3">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        
+                        <!-- Resume Download Button -->
+                        <a href="assets/resume/my-resume.pdf" 
+                           download="Emamul-Islam-Nadid-Resume.pdf" 
+                           class="btn btn-info text-white px-3 ms-2">
+                            Resume <i class="bi bi-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side - Image -->
+                <div class="col-lg-5 text-center">
+                    <img src="assets/images/profile.jpg" alt="Profile" class="img-fluid rounded">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============ PORTFOLIO SECTION ============ -->
+    <section id="portfolio" class="py-5">
+        <div class="container">
+            <h2 class="text-center text-white fw-bold mb-5">Portfolio</h2>
+
+            <!-- Project 1 -->
+            <div class="card bg-dark text-white border-secondary mb-4 p-3">
+                <div class="row g-3 align-items-center">
+                    <div class="col-md-5">
+                        <img src="assets/images/project1.png" alt="Project" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-7">
+                        <h3 class="text-info fw-bold">
+                            Online University 
+                            <a href="#" class="text-info"><i class="bi bi-link-45deg"></i></a>
+                            <a href="https://github.com/einadid" target="_blank" class="text-info"><i class="bi bi-github"></i></a>
+                        </h3>
+                        <p>
+                            This is Travel service Agency website. User can login via Facebook 
+                            sign-in, Google Sign-in and also Can Create an New Account for use 
+                            the services. User can Choice the service as he/she want.
+                        </p>
+                        <ul>
+                            <li>User can Choice the perfect vehicle as he/she Want</li>
+                            <li>User also can see his/her Current location</li>
+                            <li>Firebase Authentication Used in this Website</li>
+                            <li>User Can Login via (Google, Facebook, Github) also can Create Account</li>
+                        </ul>
+
+                        <!-- Tech tags -->
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge bg-secondary">React</span>
+                            <span class="badge bg-secondary">Firebase</span>
+                            <span class="badge bg-secondary">HTML</span>
+                            <span class="badge bg-secondary">CSS</span>
+                            <span class="badge bg-secondary">NODE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="card bg-dark text-white border-secondary mb-4 p-3">
+                <div class="row g-3 align-items-center">
+                    <div class="col-md-5">
+                        <img src="assets/images/project2.png" alt="Project" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-7">
+                        <h3 class="text-info fw-bold">
+                            Online University 
+                            <a href="#" class="text-info"><i class="bi bi-link-45deg"></i></a>
+                            <a href="https://github.com/einadid" target="_blank" class="text-info"><i class="bi bi-github"></i></a>
+                        </h3>
+                        <p>
+                            This is Travel service Agency website. User can login via Facebook 
+                            sign-in, Google Sign-in and also Can Create an New Account.
+                        </p>
+                        <ul>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipisicing.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipisicing.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipisicing.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipisicing.</li>
+                        </ul>
+
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge bg-secondary">React</span>
+                            <span class="badge bg-secondary">Firebase</span>
+                            <span class="badge bg-secondary">HTML</span>
+                            <span class="badge bg-secondary">CSS</span>
+                            <span class="badge bg-secondary">NODE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ============ SKILLS + EDUCATION SECTION ============ -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                
+                <!-- Left - Skills -->
+                <div class="col-lg-7 text-white">
+                    
+                    <h4 class="fw-bold mb-3">Expertise:</h4>
+                    <div class="d-flex flex-wrap gap-2 mb-4">
+                        <span class="badge bg-secondary p-2">React.js</span>
+                        <span class="badge bg-secondary p-2">Javascript</span>
+                        <span class="badge bg-secondary p-2">node.js</span>
+                        <span class="badge bg-secondary p-2">Firebase</span>
+                        <span class="badge bg-secondary p-2">Express.js</span>
+                        <span class="badge bg-secondary p-2">HTML</span>
+                        <span class="badge bg-secondary p-2">Bootstrap</span>
+                        <span class="badge bg-secondary p-2">MongoDB</span>
+                    </div>
+
+                    <h4 class="fw-bold mb-3">Comfortable:</h4>
+                    <div class="d-flex flex-wrap gap-2 mb-4">
+                        <span class="badge bg-secondary p-2">SQL</span>
+                        <span class="badge bg-secondary p-2">Redux</span>
+                        <span class="badge bg-secondary p-2">Socket.io</span>
+                        <span class="badge bg-secondary p-2">AWS</span>
+                        <span class="badge bg-secondary p-2">Docker</span>
+                        <span class="badge bg-secondary p-2">TypeScript</span>
+                        <span class="badge bg-secondary p-2">Next.js</span>
+                    </div>
+
+                    <h4 class="fw-bold mb-3">Familiar:</h4>
+                    <div class="d-flex flex-wrap gap-2 mb-4">
+                        <span class="badge bg-secondary p-2">C++</span>
+                        <span class="badge bg-secondary p-2">python</span>
+                        <span class="badge bg-secondary p-2">Spring Boot</span>
+                        <span class="badge bg-secondary p-2">Networking</span>
+                    </div>
+
+                    <h4 class="fw-bold mb-3">Tools:</h4>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-secondary p-2">VS CODE</span>
+                        <span class="badge bg-secondary p-2">JIRA</span>
+                        <span class="badge bg-secondary p-2">Trello</span>
+                        <span class="badge bg-secondary p-2">Git</span>
+                        <span class="badge bg-secondary p-2">GitHub</span>
+                    </div>
+                </div>
+
+                <!-- Right - Education -->
+                <div class="col-lg-5 text-center text-white d-flex flex-column justify-content-center">
+                    <h2 class="text-info fw-bold">My Education</h2>
+                    <p class="mt-2 mb-1">B.Sc in Computer Science & Engineering,</p>
+                    <p>Port City International University<br>( Chittagong, Bangladesh )</p>
+                    <small class="text-white-50">2023 - Present</small>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center text-white fw-bold mb-5">Contact with Me</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <form class="card bg-dark border-secondary p-4">
+                        <input type="text" class="form-control bg-dark text-white mb-3" placeholder="please type your name">
+                        <input type="email" class="form-control bg-dark text-white mb-3" placeholder="please type your Email">
+                        <textarea class="form-control bg-dark text-white mb-3" rows="4" placeholder="Type here message"></textarea>
+                        <button type="submit" class="btn btn-secondary text-info fw-bold">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="py-4 border-top border-secondary">
+        <div class="container text-center text-white">
+            <p class="mb-1">Copyright © 2026 | Emamul Islam Nadid</p>
+            <p class="mb-3">Chittagong, Bangladesh</p>
+            <div class="d-flex justify-content-center gap-3 fs-4">
+                <a href="https://github.com/einadid" target="_blank" class="text-info">
+                    <i class="bi bi-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/einadid" target="_blank" class="text-info">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://www.youtube.com/@einadid" target="_blank" class="text-info">
+                    <i class="bi bi-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

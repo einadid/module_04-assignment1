@@ -1,0 +1,281 @@
+/* ============================================
+   PORTFOLIO - Cyan to Blue Gradient Theme
+============================================ */
+
+/* Gradient Colors Variables */
+:root {
+    --gradient-main: linear-gradient(135deg, #00d4ff 0%, #0066ff 50%, #001e6e 100%);
+    --gradient-hover: linear-gradient(135deg, #0066ff 0%, #001e6e 100%);
+    --gradient-soft: linear-gradient(135deg, #00d4ff, #0066ff);
+    --cyan-light: #00d4ff;
+    --blue-mid: #0066ff;
+    --blue-dark: #001e6e;
+    --dark-bg: #0a0a15;
+    --card-bg: #131325;
+}
+
+/* Body */
+body {
+    background-color: var(--dark-bg);
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar background */
+.navbar {
+    background-color: rgba(10, 10, 21, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+}
+
+/* Profile image */
+section#home img {
+    max-width: 350px;
+}
+
+
+/* ==================== 
+   GRADIENT TEXT (HI!, names, etc)
+==================== */
+.text-info {
+    background: var(--gradient-soft);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent !important;
+}
+
+/* Icons এর জন্য আলাদা rule (icon এ gradient text কাজ করে না) */
+i.text-info,
+.text-info i {
+    background: none;
+    -webkit-text-fill-color: initial;
+    color: #00d4ff !important;
+}
+
+
+/* ==================== 
+   GRADIENT BUTTONS (Resume, Send)
+==================== */
+.btn-info {
+    background: var(--gradient-main) !important;
+    border: none !important;
+    color: white !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 102, 255, 0.3);
+}
+
+.btn-info:hover {
+    background: var(--gradient-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 102, 255, 0.5);
+    color: white !important;
+}
+
+/* Send Button (Contact form) */
+.btn-secondary {
+    background: var(--gradient-main) !important;
+    border: none !important;
+    color: white !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: var(--gradient-hover) !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+/* Send button এ text-info class থাকলে white করো */
+.btn-secondary.text-info {
+    background: var(--gradient-main) !important;
+    color: white !important;
+    -webkit-text-fill-color: white !important;
+}
+
+
+/* ==================== 
+   BADGES (Skill tags, Tech tags)
+==================== */
+.badge.bg-secondary {
+    background: var(--gradient-main) !important;
+    color: white !important;
+    padding: 8px 14px !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.badge.bg-secondary:hover {
+    background: var(--gradient-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 102, 255, 0.4);
+}
+
+
+/* ==================== 
+   CARDS (Project cards)
+==================== */
+.card.bg-dark {
+    background: var(--card-bg) !important;
+    border: 1px solid rgba(0, 212, 255, 0.15) !important;
+    transition: all 0.3s ease;
+}
+
+.card.bg-dark:hover {
+    border-color: var(--cyan-light) !important;
+    box-shadow: 0 10px 30px rgba(0, 102, 255, 0.2);
+    transform: translateY(-3px);
+}
+
+
+/* ==================== 
+   FORM INPUTS
+==================== */
+.form-control {
+    background-color: var(--dark-bg) !important;
+    border: 1px solid rgba(0, 212, 255, 0.2) !important;
+    color: white !important;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background-color: var(--dark-bg) !important;
+    border-color: var(--cyan-light) !important;
+    color: white !important;
+    box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.15) !important;
+}
+
+.form-control::placeholder {
+    color: #6b7280 !important;
+}
+
+
+/* ==================== 
+   NAV LINKS HOVER
+==================== */
+.nav-link {
+    color: rgba(255, 255, 255, 0.7) !important;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--cyan-light) !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: var(--gradient-soft);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 70%;
+}
+
+
+/* ==================== 
+   SOCIAL ICONS HOVER
+==================== */
+a.text-info {
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+a.text-info:hover {
+    transform: translateY(-3px);
+    filter: drop-shadow(0 4px 8px rgba(0, 212, 255, 0.5));
+}
+
+
+/* ==================== 
+   FOOTER
+==================== */
+footer {
+    background-color: var(--card-bg);
+    border-top: 1px solid rgba(0, 212, 255, 0.15) !important;
+}
+
+
+/* ==================== 
+   LOGO IMAGE
+==================== */
+.navbar-brand img {
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+    transform: scale(1.1);
+}
+
+
+/* ==================== 
+   PROFILE IMAGE GLOW
+==================== */
+section#home img[alt="Profile"] {
+    border: 3px solid transparent;
+    background: var(--gradient-main);
+    padding: 4px;
+    box-shadow: 0 10px 40px rgba(0, 102, 255, 0.3);
+}
+
+
+/* ==================== 
+   SCROLLBAR (Bonus)
+==================== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gradient-soft);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gradient-hover);
+}
+
+
+/* ==================== 
+   SELECTION COLOR
+==================== */
+::selection {
+    background: var(--cyan-light);
+    color: white;
+}
+
+
+/* ==================== 
+   RESPONSIVE
+==================== */
+@media (max-width: 768px) {
+    section#home img {
+        max-width: 250px;
+    }
+    
+    .display-3 {
+        font-size: 2.5rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+}
